@@ -1,0 +1,120 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      3567,        112]
+NotebookOptionsPosition[      3060,         94]
+NotebookOutlinePosition[      3489,        111]
+CellTagsIndexPosition[      3446,        108]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Colors for the glider", "Title",
+ CellChangeTimes->{{3.965100796652244*^9, 3.965100802431808*^9}, {
+  4.001880095289736*^9, 
+  4.00188009612796*^9}},ExpressionUUID->"c84a539a-7c5f-4f04-9348-\
+5895070f4645"],
+
+Cell[BoxData[{
+ RowBox[{"Clear", "[", 
+  RowBox[{
+  "maincolor", ",", "kmaxcolor", ",", "kmincolor", ",", "secondarycolor", ",",
+    "bothstablecolor"}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"maincolor", "=", 
+    RowBox[{"RGBColor", "[", "\"\<#FF7070\>\"", "]"}]}], ";"}], 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"kmaxcolor", "=", 
+     RowBox[{"RGBColor", "[", 
+      RowBox[{"0.81", ",", "0.", ",", "0."}], "]"}]}], ";"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"kmaxcolor", "=", 
+    RowBox[{"RGBColor", "[", "\"\<#C80202\>\"", "]"}]}], ";"}], 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"kmincolor", "=", 
+     RowBox[{"RGBColor", "[", 
+      RowBox[{"0.", ",", "0.01", ",", "0.92"}], "]"}]}], ";"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"kmincolor", "=", 
+    RowBox[{"RGBColor", "[", "\"\<#00A0BE\>\"", "]"}]}], ";"}], 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"secondarycolor", "=", 
+     RowBox[{"RGBColor", "[", 
+      RowBox[{"0.57", ",", "0.81", ",", "0."}], "]"}]}], ";"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"secondarycolor", "=", 
+    RowBox[{"RGBColor", "[", "\"\<#85E88E\>\"", "]"}]}], ";"}], 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"bothstablecolor", "=", 
+     RowBox[{"RGBColor", "[", 
+      RowBox[{"0.76", ",", "0.76", ",", "0.76"}], "]"}]}], ";"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"bothstablecolor", "=", 
+   RowBox[{"RGBColor", "[", "\"\<#C1C1C1\>\"", "]"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"stripcolor", "=", 
+   RowBox[{"RGBColor", "[", "\"\<#5F308C\>\"", "]"}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.965100835981405*^9, 3.965100854248309*^9}, {
+  3.965100886451962*^9, 3.965100912402959*^9}, {3.965101877075536*^9, 
+  3.96510190329641*^9}, {3.965118570003928*^9, 3.965118608826441*^9}, {
+  3.965448016763219*^9, 3.965448076324862*^9}, {3.96544831559134*^9, 
+  3.965448336838677*^9}, {3.969907336372621*^9, 3.969907372533934*^9}, {
+  3.97328016653955*^9, 
+  3.973280185363394*^9}},ExpressionUUID->"916426d1-537a-4301-a11d-\
+d326ee456c20"]
+}, Open  ]]
+},
+WindowSize->{630, 1307},
+WindowMargins->{{Automatic, 10}, {Automatic, 10}},
+Magnification:>1.25 Inherited,
+FrontEndVersion->"14.0 for Mac OS X ARM (64-bit) (December 12, 2023)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"c4a6a473-edbb-4b39-b9f7-70af83515eb1"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 212, 4, 123, "Title",ExpressionUUID->"c84a539a-7c5f-4f04-9348-5895070f4645"],
+Cell[795, 28, 2249, 63, 324, "Input",ExpressionUUID->"916426d1-537a-4301-a11d-d326ee456c20"]
+}, Open  ]]
+}
+]
+*)
+
