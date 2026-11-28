@@ -11,7 +11,7 @@ The main notebooks are
 - `glider_cone.nb`: generates the contours on the deformed cone (Fig. 3 of the main text).
 - `glider_umbilic_fig.nb`: plots the surface near the neighborhood of an elliptic and hyperbolic umbilic, the contours of constant principal curvatures, and the contours of constant absolute orientation (Fig. 4 of the main text).
 - `glider_entrapment_schematic.nb`: produces the schematic that motivates the approximate shape of the zero-energy contours (Fig. 5 of the main text).
-- `glider_umbilic_theory.nb`: notebook to test the limits of the analytical approximations for the zero-energy contours near an umbilic. This notebook produces a lot of plots and has not be optimized[^1].
+- `glider_umbilic_theory.nb`: notebook to test the limits of the analytical approximations for the zero-energy contours near an umbilic. This notebook produces a lot of plots and has not been optimized[^1].
 - `glider_numerics_single_umbilic.nb`: solves the dimensionless equations of motion for the glider near an isolated umbilic and generates the resulting trajectories. The notebook produces Figs. 6(a), 6(b), and 7(a) of the main text, Figs. S2(a) and S2(b) of the Supplemental Material, and the frames of Movies M1, M2, and M3.
 - `glider_umbilic_hopping.nb`: solves for the complex trajectory of the glider on an ellipsoid. It produces Fig. 7(b) of the main text and the frames of Movie M4.
 
