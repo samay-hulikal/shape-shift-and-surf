@@ -6,6 +6,7 @@ This repository contains the Mathematica notebooks for all the analyses and code
 `glider_colors.nb` and `mathematica_mplstyle.nb` define plot styles for the rest of the notebooks.
 
 The main notebooks are
+
     - `glider_orientation_states.nb`: contains the relevant code to generate Fig. 2 of the main text and Fig. S1(b) of the Supplemental Material pertaining to the orientation states of the glider.
     - `glider_cone.nb`: generates the contours on the deformed cone (Fig. 3 of the main text).
     - `glider_umbilic_fig.nb`: plots the surface near the neighborhood of an elliptic and hyperbolic umbilic, the contours of constant principal curvatures, and the contours of constant absolute orientation (Fig. 4 of the main text).
