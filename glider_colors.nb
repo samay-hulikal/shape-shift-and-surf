@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[      3567,        112]
+NotebookDataLength[      3568,        112]
 NotebookOptionsPosition[      3060,         94]
-NotebookOutlinePosition[      3489,        111]
-CellTagsIndexPosition[      3446,        108]
+NotebookOutlinePosition[      3490,        111]
+CellTagsIndexPosition[      3447,        108]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -92,8 +92,8 @@ Cell[BoxData[{
 d326ee456c20"]
 }, Open  ]]
 },
-WindowSize->{630, 1307},
-WindowMargins->{{Automatic, 10}, {Automatic, 10}},
+WindowSize->{837, 1307},
+WindowMargins->{{861, Automatic}, {Automatic, 10}},
 Magnification:>1.25 Inherited,
 FrontEndVersion->"14.0 for Mac OS X ARM (64-bit) (December 12, 2023)",
 StyleDefinitions->"Default.nb",
@@ -112,7 +112,7 @@ CellTagsIndex->{}
 Notebook[{
 Cell[CellGroupData[{
 Cell[580, 22, 212, 4, 123, "Title",ExpressionUUID->"c84a539a-7c5f-4f04-9348-5895070f4645"],
-Cell[795, 28, 2249, 63, 324, "Input",ExpressionUUID->"916426d1-537a-4301-a11d-d326ee456c20"]
+Cell[795, 28, 2249, 63, 298, "Input",ExpressionUUID->"916426d1-537a-4301-a11d-d326ee456c20"]
 }, Open  ]]
 }
 ]
